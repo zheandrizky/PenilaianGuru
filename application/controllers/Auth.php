@@ -39,10 +39,6 @@ class Auth extends CI_Controller
 
 			$this->form_validation->set_message('required', 'Tidak Boleh Kosong');
 			if ($this->form_validation->run() === TRUE) {
-				$message = array('status' => true, 'message' => 'SELAMAT DATANG DI APLIKASI PENILAIAN KINERJA GURU DAN ABSENSI GURU');
-
-				$this->session->set_flashdata('message', $message);
-
 				redirect('dashboard');
 			}
 		}

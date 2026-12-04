@@ -48,12 +48,12 @@ class Model_penilaian extends CI_Model
     }
     public function getjoin1()
     {
-        $this->db->select('a.*,b.*,c.*,d.*');
+        $this->db->select('c.id_guru,c.nama_guru');
         $this->db->from('nilai a');
         $this->db->join('periode b', 'a.id_periode=b.id_periode', 'left');
         $this->db->join('guru c', 'a.id_guru=c.id_guru', 'left');
         $this->db->join('kriteria d', 'a.id_kriteria=d.id_kriteria', 'left');
-        $this->db->group_by('a.id_guru');
+        $this->db->group_by('c.id_guru,c.nama_guru');
         $query = $this->db->get();
         return $query;
     }

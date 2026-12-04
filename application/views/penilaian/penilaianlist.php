@@ -30,10 +30,7 @@
                                     foreach ($penilaian as $p) : ?>
                                         <tr>
                                             <td> <?php echo $no++ ?> </td>
-                                            <!-- <td> <?php echo $p->tahun_penilai; ?> </td> -->
                                             <td> <?php echo $p->nama_guru; ?> </td>
-                                            <!-- <td> <?php echo $p->nama_kriteria; ?> </td> -->
-                                            <!-- <td> <?php echo $p->nilai; ?> </td> -->
                                             <td>
                                                 <a href="<?php echo base_url('penilaian/update/' . $p->id_guru); ?>" class="btn btn-inverse-warning for inverse buttons">Nilai sekarang!!</a>
                                                 <a href="<?php echo base_url('penilaian/delete/' . $p->id_guru); ?>" class="btn btn-inverse-danger for inverse buttons">Hapus</a>
