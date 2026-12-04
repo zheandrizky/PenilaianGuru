@@ -1,0 +1,57 @@
+# ===========================================
+# OS & Explorer (Windows / macOS)
+# ===========================================
+.DS_Store
+Thumbs.db
+desktop.ini
+*.lnk
+
+# ===========================================
+# Editor / IDE
+# ===========================================
+.idea/
+.vscode/
+/nbproject/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*~
+
+# ===========================================
+# Dependency
+# ===========================================
+/vendor/
+node_modules/
+
+# ===========================================
+# Runtime CodeIgniter
+# ===========================================
+application/cache/*
+!application/cache/index.html
+
+application/logs/*
+!application/logs/index.html
+
+# ===========================================
+# File upload dari user (data runtime, bukan source)
+# ===========================================
+/upload/files/*
+!/upload/files/index.html
+
+# ===========================================
+# Config lokal / rahasia
+# ===========================================
+.env
+.env.*
+!.env.example
+
+# Kredensial DB tiap mesin (template: application/config/database.example.php)
+application/config/database.php
+
+# ===========================================
+# Log & cache sementara
+# ===========================================
+*.log
+*.tmp
+.php-cs-fixer.cache
+.phpunit.result.cache
